@@ -1,0 +1,94 @@
+.page-publications{background:#dcd6c7}
+.page-publications .site-header{background:linear-gradient(#080907d9,transparent)}
+.page-publications [aria-current="page"]{color:var(--gold)}
+.publications-hero{position:relative;min-height:72svh;display:flex;align-items:flex-end;padding:160px max(5vw,calc((100vw - 1300px)/2)) 82px;color:#fff;background:#0d0f0c;overflow:hidden}
+.publications-hero__image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.publications-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#070806c9 0%,#07080645 32%,#070806e8 100%),linear-gradient(90deg,#070806d9 0%,transparent 68%)}
+.publications-hero__content{position:relative;z-index:1;max-width:900px}
+.publications-hero .kicker{color:var(--gold)}
+.publications-hero h1{font:700 clamp(68px,10vw,148px)/.78 var(--cond);letter-spacing:-.045em;text-transform:uppercase;margin:24px 0 28px}
+.publications-hero h1 em{font-family:Georgia,serif;font-weight:400;text-transform:none;color:var(--gold)}
+.publications-hero__lede{max-width:670px;font-size:clamp(19px,2vw,25px);line-height:1.4;color:#e8e5dc}
+.publications-hero__actions{display:flex;gap:18px;align-items:center;margin-top:32px}
+.publications-page{padding-top:92px}
+.publications-page .section-heading{margin-bottom:42px}
+.publications-page .pub-panel{min-height:520px}
+.publication-intro{display:grid;grid-template-columns:1fr 1fr;gap:8vw;padding-bottom:80px;border-bottom:1px solid #aba596}
+.publication-intro h2{font:700 clamp(48px,6vw,86px)/.9 var(--cond);text-transform:uppercase;letter-spacing:-.03em}
+.publication-intro h2 em{font-family:Georgia,serif;font-weight:400;text-transform:none;color:var(--moss)}
+.publication-intro p{font-size:19px;color:#626456;max-width:570px}
+.book-cover{position:relative;width:min(155px,54%);margin:23px 0 25px;aspect-ratio:3/4;overflow:hidden;background:#c9c2b2;box-shadow:0 18px 34px #0003}
+.book-cover img{width:100%;height:100%;object-fit:cover}
+.books-panel article{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.books-panel article h3{margin-top:12px;overflow-wrap:break-word}
+.books-panel article a{margin-top:auto}
+.book-new-badge{display:inline-flex!important;align-items:center;gap:7px;color:#b7d84b!important;font-weight:800;animation:multipage-pulse 3.6s ease-in-out infinite}
+.book-new-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#b7d84b;box-shadow:0 0 13px #b7d84b}
+.pub-panel>.pub-more-studies{display:grid;grid-template-columns:90px 1fr 280px;gap:20px;align-items:center;border-bottom:0;padding:18px 10px;color:#55584c;background:linear-gradient(90deg,#c9c3b466,transparent 72%)}
+.pub-panel>.pub-more-studies>span{font-family:var(--cond);font-size:21px;color:var(--moss);letter-spacing:.18em}
+.pub-panel>.pub-more-studies h3{margin:0;font-family:var(--cond);font-size:18px;line-height:1.1;letter-spacing:.04em;text-transform:uppercase;color:inherit}
+.pub-panel>.pub-more-studies p{margin:0;color:#77766d;font-size:13px}
+.page-back{display:inline-flex;margin-top:42px;color:#5f6925;font-weight:700;text-decoration:none;border-bottom:1px solid #5f692566}
+.test-note{background:#1d2118;color:#dce0d6;padding:24px max(5vw,calc((100vw - 1300px)/2));display:flex;gap:20px;justify-content:space-between;align-items:center;font-size:13px}
+.test-note strong{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:10px}
+.page-footer{background:#0d0f0c;color:#8b8e84;padding:42px 5vw;display:grid;grid-template-columns:minmax(300px,1fr) auto minmax(220px,1fr);align-items:center;gap:36px;font-size:12px}
+.page-footer__identity{display:flex;align-items:center;gap:28px}
+.page-footer__identity img{width:180px;filter:invert(1);opacity:.8}
+.page-footer__identity p{margin:2px 0}
+.page-footer__legal{display:flex;justify-content:center;gap:20px}
+.page-footer__legal a{color:#a4a79e;text-decoration:none;white-space:nowrap}
+.page-footer__social{display:flex;justify-content:flex-end;gap:10px}
+.page-footer__social a{width:34px;height:34px;border:1px solid #ffffff26;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font:700 11px var(--sans)}
+.page-footer a:hover{color:var(--gold);border-color:var(--gold)}
+@keyframes multipage-pulse{50%{text-shadow:0 0 15px #b7d84b;filter:brightness(1.25)}}
+@media(max-width:1050px){.publication-intro{grid-template-columns:1fr}.page-footer{grid-template-columns:1fr;text-align:center}.page-footer__identity,.page-footer__legal,.page-footer__social{justify-content:center}}
+@media(max-width:760px){.publications-hero{min-height:80svh;padding:130px 22px 60px}.publications-hero h1{font-size:64px}.publications-hero__actions{align-items:flex-start;flex-direction:column}.publications-page{padding-top:70px}.pub-more-studies{grid-template-columns:55px 1fr}.pub-more-studies p{grid-column:2}.page-footer__identity{flex-direction:column;gap:12px}.page-footer__legal{flex-wrap:wrap}.test-note{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.book-new-badge{animation:none}}
+
+/* Complete multipage test: shared interior-page presentation. */
+.page-inner{background:#dcd6c7}
+.page-inner .site-header{background:linear-gradient(180deg,#070806eb 0%,#070806ae 68%,transparent 100%)}
+.page-inner .site-header.scrolled,
+.page-publications .site-header.scrolled{background:#0b0d0a;backdrop-filter:none;border-bottom:0}
+.section-page-hero{position:relative;min-height:72svh;display:flex;align-items:flex-end;padding:160px max(5vw,calc((100vw - 1300px)/2)) 78px;color:#fff;background:#0c0e0b;overflow:hidden}
+.section-page-hero__image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.section-page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#060705d6 0%,#0607053f 34%,#060705ed 100%),linear-gradient(90deg,#060705db 0%,transparent 72%)}
+.section-page-hero__content{position:relative;z-index:1;max-width:900px}
+.section-page-hero .kicker{color:var(--gold)}
+.section-page-hero h1{font:700 clamp(68px,10vw,148px)/.78 var(--cond);letter-spacing:-.045em;text-transform:uppercase;margin:24px 0 28px}
+.section-page-hero h1 em{font-family:Georgia,serif;font-weight:400;text-transform:none;color:var(--gold)}
+.section-page-hero__lede{max-width:690px;font-size:clamp(19px,2vw,25px);line-height:1.4;color:#ebe8df;margin-bottom:32px}
+.section-page-hero--figures .section-page-hero__image{object-position:16% center}
+.section-page-hero--method .section-page-hero__image{object-position:center 56%}
+.section-page-hero--services .section-page-hero__image{object-position:center}
+.section-page-hero--about .section-page-hero__image{object-position:center;filter:none}
+.section-page-hero--about::after{background:linear-gradient(180deg,#11130fcf 0%,#11130f55 36%,#11130ff0 100%),linear-gradient(90deg,#11130fdb 0%,transparent 72%)}
+.page-inner main>.paleontology,
+.page-inner main>.figures,
+.page-inner main>.statement,
+.page-inner main>.services,
+.page-inner main>.about{padding-top:110px}
+.page-about main>.about{background:var(--paper)!important}
+.page-inner main>.contact{margin-top:0}
+.page-about main>.contact{padding-top:78px;padding-bottom:78px}
+.page-inner .figure-method-link{margin-top:24px}
+.page-inner .about-network{margin-bottom:0}
+.page-inner [aria-current="page"]{color:var(--gold)}
+
+/* The multipage homepage is a self-contained cover: the two hero slides are
+   the complete page, while the former long-form sections remain untouched in
+   the scrolling-version directory. */
+html:has(body.page-multipage-home){height:100%;overflow:hidden}
+.page-multipage-home{position:fixed!important;inset:0!important;width:100%!important;height:100svh!important;min-height:0!important;overflow:hidden!important;overscroll-behavior:none;background:#0e0f0c}
+.page-multipage-home main{height:100svh!important;min-height:0!important;overflow:hidden!important}
+.page-multipage-home main>.hero{height:100svh!important;min-height:100svh!important}
+.page-multipage-home main>.hero~*,
+.page-multipage-home>footer,
+.page-multipage-home>.test-note{display:none!important}
+@media(max-width:760px){
+  .section-page-hero{min-height:78svh;padding:130px 22px 58px}
+  .section-page-hero h1{font-size:62px}
+  .section-page-hero--about .section-page-hero__image{object-position:center top}
+  .page-inner main>.paleontology,.page-inner main>.figures,.page-inner main>.statement,.page-inner main>.services,.page-inner main>.about{padding-top:72px}
+  .page-about main>.contact{padding-top:58px;padding-bottom:58px}
+}
