@@ -1,2 +1,3 @@
-# eofauna-multilingual-review
-Temporary review of the Eofauna multilingual multipage website
+# Eofauna multilingual review
+
+Temporary review copy of the active multipage website.
