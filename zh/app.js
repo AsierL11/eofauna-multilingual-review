@@ -292,7 +292,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Paraceratherium grangeri</em> 是渐新世的一种巨型奇蹄类动物，与现代犀牛有亲缘关系，也是已知最大的陆生哺乳动物之一。本复原基于 AMNH 18650、AMNH 26387 和 AMNH 26175 三件标本，模型按目前记录中最大的 AMNH 26175 缩放。这些标本共同确定了它非凡的高度、相对纤细的比例和近似马匹的外部轮廓。这款科学严谨的 1:35 比例模型代表肩高约 4.4 米的个体，成品尺寸为 23 × 14 厘米。',
       specimenBasis: 'AMNH 18650; 26387 和 26175（按 AMNH 26175 的比例缩放，AMNH 26175 是目前报道的最大标本）',
       facts: [['模型尺寸', '23 × 14 cm'], ['属', 'Paraceratherium'], ['种', 'P. grangeri'], ['肩高', '360–440 cm'], ['时代', '早渐新世'], ['地点', '东亚']],
-      images: ['../../assets/products/official-hires/paraceratherium.jpg', '../../assets/products/official-hires/paraceratherium-2.jpg', '../../assets/products/official-hires/paraceratherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/paraceratherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-3.jpg'],
     },
     'anancus-arvernensis': {
       title: 'Anancus',
@@ -303,7 +303,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Anancus arvernensis</em> 是一种高度特化的四脊齿型嵌齿象，从晚中新世到早更新世广泛分布于欧洲。本复原基于 IGF 319 和 IGB 276；它们的解剖结构确定了高耸、近似现代象的颅顶，强壮的身体以及醒目的上象牙。其近乎笔直的上象牙在生前可长约 3.7 米，而下象牙完全缺失。Eofauna 这款科学严谨的 1:35 比例模型代表肩高约 2.35–2.8 米的个体，尺寸为 21 × 8.5 厘米。',
       specimenBasis: 'IGF 319 和 IGB 276',
       facts: [['模型尺寸', '21 × 8.5 厘米'], ['属', 'Anancus'], ['种', 'A. arvernensis'], ['肩高', '235–280 cm'], ['时代', '晚中新世–早更新世'], ['地点', '欧洲']],
-      images: ['../../assets/products/official-hires/anancus.jpg', '../../assets/products/official-hires/anancus-2.jpg', '../../assets/products/official-hires/anancus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/anancus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-3.jpg'],
     },
     'ankylosaurus-magniventris': {
       title: 'Ankylosaurus',
@@ -314,7 +314,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Ankylosaurus magniventris</em> 是已知最大的甲龙科成员，也是装甲最厚重的恐龙之一。本复原基于 AMNH 5214——它保存了该属目前最完整的头骨和尾锤——并参考了更大的头骨 CMN 8880。这些互补标本共同确定了宽阔的身体比例、低矮姿态、头骨形状、皮内成骨排列和巨大的防御性尾部。装甲被视为动物解剖结构的一部分进行复原，而非简单的表面装饰。成品按 1:35 比例制作，尺寸为 23 × 6 厘米。',
       specimenBasis: 'AMNH 5214 和 CMN 8880',
       facts: [['模型尺寸', '23 × 6 cm'], ['属', 'Ankylosaurus'], ['种', 'A. magniventris'], ['体长', '8.7 米'], ['时代', '上白垩世'], ['地点', '北美洲']],
-      images: ['../../assets/products/official-hires/ankylosaurus.jpg', '../../assets/products/official-hires/ankylosaurus-2.jpg', '../../assets/products/official-hires/ankylosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/ankylosaurus-magniventris',
     },
     'american-mastodon': {
@@ -327,7 +327,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '美洲乳齿象 <em>Mammut americanum</em> 是乳齿象科中最强壮、最特化的成员之一。Eofauna 的复原基于 ISM 71.3.261，并按最大的兰乔拉布雷亚期标本缩放，将可靠的解剖学参考与该物种体型上限的证据结合起来。其比例体现了这种上新世至更新世北美长鼻类动物的强健体型。西部种群近年被确认为 <em>Mammut pacificum</em>。这款科学严谨的 1:35 比例模型尺寸为 20 × 9.5 厘米。',
       specimenBasis: 'ISM 71.3.261（按最大的兰乔拉布雷亚期标本缩放）',
       facts: [['模型尺寸', '20 × 9.5 厘米'], ['属', 'Mammut'], ['种', 'M. americanum'], ['肩高', '270–320 cm'], ['时代', '上新世–更新世'], ['地点', '北美洲']],
-      images: ['../../assets/products/official-hires/american-mastodon.jpg', '../../assets/products/official-hires/american-mastodon-2.jpg', '../../assets/products/official-hires/american-mastodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/american-mastodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/american-mastodon',
     },
     'columbian-mammoth': {
@@ -339,7 +339,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '哥伦比亚猛犸象 <em>Mammuthus columbi</em> 是中–晚更新世北美特有的大型猛犸象。本复原以 DMNS 1359 为主要解剖参考，并按异常巨大的 UNSM 5-9-22“Archie”缩放。这种方法将参考骨骼的解剖结构与该物种更大体型的证据结合起来，其肩高估计为 3.7–4.2 米。古 DNA 表明，哥伦比亚猛犸象源自草原猛犸象与真猛犸象谱系的杂交。这款科学严谨的 1:35 比例模型尺寸为 21 × 12 厘米。',
       specimenBasis: 'DMNS 1359（放大至 UNSM 5-9-22 “Archie”）',
       facts: [['模型尺寸', '21 × 12 cm'], ['属', 'Mammuthus'], ['种', 'M. columbi'], ['肩高', '370–420 cm'], ['时代', '中–晚更新世'], ['地点', '北美洲']],
-      images: ['../../assets/products/official-hires/columbian-mammoth.jpg', '../../assets/products/official-hires/columbian-mammoth-2.jpg', '../../assets/products/official-hires/columbian-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/columbian-mammoth',
     },
     'tyrannosaurus-sue': {
@@ -352,7 +352,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '作为已知最大的陆生捕食者之一，本复原基于异常完整的 FMNH PR 2081 标本“SUE”。其骨骼比例被转化为一套以证据为依据的肌肉、身体体积和外部形态复原，最终制作成尺寸为 33 × 13 厘米的 1:35 比例模型。该模型代表这一属相对较早的形态，曾被提议命名为 <em>Tyrannosaurus imperator</em>，但这一分类解释仍有争议。因此，Eofauna 谨慎地将其表述为 <em>Tyrannosaurus imperator / rex</em>，而不把这一提议视为定论。',
       specimenBasis: 'FMNH PR 2081',
       facts: [['模型尺寸', '33 × 13 cm'], ['属', 'Tyrannosaurus'], ['种', 'T. imperator / rex'], ['体长', '12.5 米'], ['时代', '上白垩世'], ['地点', '北美洲']],
-      images: ['../../assets/products/official-hires/tyrannosaurus-sue.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-2.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/tyrannosaurus-sue',
     },
     konobelodon: {
@@ -364,7 +364,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Konobelodon atticus</em> 是体型最大、最特化的铲齿象类之一，代表这一铲齿长鼻类谱系在欧洲的最后阶段。Eofauna 的复原基于 Pestszentlőrinc 出土材料，呈现了该动物独特的组合：巨大且相对笔直的上象牙，以及背腹向扁平的巨型下颌象牙。这些结构被整合进完整的身体复原，代表肩高约 3.3 米的个体。这款科学严谨的 1:35 比例模型尺寸为 23 × 11 厘米。',
       specimenBasis: 'Pestszentlörinc',
       facts: [['模型尺寸', '23 × 11 cm'], ['属', 'Konobelodon'], ['种', 'K. atticus'], ['肩高', '330 cm'], ['时代', '晚中新世–早上新世'], ['地点', '欧洲，可能也包括北非']],
-      images: ['../../assets/products/official-hires/konobelodon.jpg', '../../assets/products/official-hires/konobelodon-2.jpg', '../../assets/products/official-hires/konobelodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/konobelodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/konobelodon',
     },
     'diplodocus-carnegii': {
@@ -377,7 +377,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Diplodocus carnegii</em> 是辨识度最高的蜥脚类恐龙之一，拥有细长身体和约 15.5 米长的非凡尾部。Eofauna 的复原主要基于正模标本 CM 84，并由一项发表于<a href="https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24574" target="_blank" rel="noreferrer">同行评审科学研究</a>中的三维肌肉骨骼复原发展而来。整个过程从逐骨构建的骨骼模型，经由肌肉和身体体积，推进至动物生前的外部形态。这款科学严谨的 1:40 比例模型代表约 26 米的总身长，尺寸为 62 × 11 厘米。',
       specimenBasis: '主要基于正模标本 (CM 84)',
       facts: [['模型尺寸', '62 × 11 cm'], ['属', 'Diplodocus'], ['种', 'D. carnegii'], ['体长', '26 m'], ['时代', '晚侏罗世'], ['地点', '北美洲']],
-      images: ['../../assets/products/official-hires/diplodocus.jpg', '../../assets/products/official-hires/diplodocus-2.jpg', '../../assets/products/official-hires/diplodocus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/diplodocus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/diplodocus-carnegii',
     },
     'triceratops-sp': {
@@ -392,7 +392,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       specimenBasis: 'MOR 3027 和 UCMP 128561（放大至 UCMP 128561）',
       facts: [['模型尺寸', '13.5 × 20 厘米'], ['属', 'Triceratops'], ['种', 'T. sp.'], ['臀高', '300 cm'], ['时代', '上白垩世'], ['地点', '北美洲']],
       factsHtml: { '种': '<em>T.</em> <span class="taxon-qualifier">sp.</span>' },
-      images: ['../../assets/products/official-hires/triceratops.jpg', '../../assets/products/official-hires/triceratops-2.jpg', '../../assets/products/official-hires/triceratops-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/triceratops.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/triceratops-sp',
       note: '这款 PVC 模型提供两种配色，并附带一张收藏卡或游戏卡。',
     },
@@ -405,7 +405,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Deinotherium giganteum</em> 是恐象科中最大的成员之一，生活在中–晚中新世的欧洲。本复原基于 Kettlasbrunn 和 Eppelsheim 出土材料，它们确定了高大的身体比例和解剖结构。与现代象不同，<em>Deinotherium</em> 的下颌具有向下弯曲的标志性象牙，位于相对较短的象鼻下方，并呈现出多种与灵活体格相关的适应特征。这款科学严谨的 1:35 比例模型代表肩高约 3.7–4.1 米的个体，尺寸为 13 × 20 厘米。',
       specimenBasis: 'Kettlasbrunn 和 Eppelsheim',
       facts: [['模型尺寸', '13 × 20 cm'], ['属', 'Deinotherium'], ['种', 'D. giganteum'], ['肩高', '370–410 cm'], ['时代', '中–晚中新世'], ['地点', '欧洲']],
-      images: ['../../assets/products/official-hires/deinotherium.jpg', '../../assets/products/official-hires/deinotherium-2.jpg', '../../assets/products/official-hires/deinotherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/deinotherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/deinotherium',
     },
     atlasaurus: {
@@ -417,7 +417,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Atlasaurus imelakei</em> 是北非中侏罗世的一种原始新蜥脚类，目前仅发现一具来自摩洛哥的近乎完整骨骼。Eofauna 的复原基于这件模式标本，它保存了该属与众不同的身体比例。与一般蜥脚类相比，它的颈部相对较短，而修长且比例匀称的四肢表明其运动能力可能强于许多近缘类型。这款科学严谨的 1:40 比例模型代表体长约 15.5 米的个体，尺寸为 22.5 × 30 厘米。',
       specimenBasis: '模式标本',
       facts: [['模型尺寸', '22.5 × 30 厘米'], ['属', 'Atlasaurus'], ['种', 'A. imelakei'], ['体长', '15.5 米'], ['时代', '中侏罗世'], ['地点', '北非']],
-      images: ['../../assets/products/official-hires/atlasaurus.jpg', '../../assets/products/official-hires/atlasaurus-2.jpg', '../../assets/products/official-hires/atlasaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/atlasaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/atlasaurus',
     },
     giganotosaurus: {
@@ -429,7 +429,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '作为已知最大的陆生捕食者之一，本复原以正模标本 MUCPv-CH1 为主要解剖基础，并按体型更大的个体 MUCPv-95 缩放；后者仅保存不完整的下颌骨。这种方法既保留了更完整标本所记录的解剖结构，也反映了更大体型的证据。骨骼、肌肉和外部体积均按照 Eofauna 的循证流程复原。成品为 1:35 比例，代表体长约 12–13 米的个体，尺寸为 38 × 11 厘米。',
       specimenBasis: 'MUCPv-CH1（放大至 MUCPv-95）',
       facts: [['模型尺寸', '38 × 11 cm'], ['属', 'Giganotosaurus'], ['种', 'G. carolinii'], ['体长', '12–13 m'], ['时代', '晚白垩世早期'], ['地点', '南美洲']],
-      images: ['../../assets/products/official-hires/giganotosaurus.jpg', '../../assets/products/official-hires/giganotosaurus-2.jpg', '../../assets/products/official-hires/giganotosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/giganotosaurus',
     },
     'straight-tusked-elephant': {
@@ -441,7 +441,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '直牙象 <em>Palaeoloxodon antiquus</em> 是已知体格最强壮的象类之一，生活在中–晚更新世的欧洲。Eofauna 的复原基于 152-E9、175-E23A 和 175-E23B 三件标本。它们的解剖结构确定了庞大的身体、很长且相对笔直的象牙，以及与其特征性额顶嵴相关的非凡肌肉系统。该物种与现生非洲森林象关系密切。这款科学严谨的 1:35 比例模型代表肩高约 4 米的个体，尺寸为 12.5 × 24 厘米。',
       specimenBasis: '152-E9 / 175-E23A / 175-E23B',
       facts: [['模型尺寸', '12.5 × 24 厘米'], ['属', 'Palaeoloxodon'], ['种', 'P. antiquus'], ['肩高', '400–420 cm'], ['时代', '中–晚更新世'], ['地点', '欧洲']],
-      images: ['../../assets/products/official-hires/straight-tusked-elephant.jpg', '../../assets/products/official-hires/straight-tusked-elephant-2.jpg', '../../assets/products/official-hires/straight-tusked-elephant-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/straight-tusked-elephant',
     },
     'steppe-mammoth': {
@@ -453,7 +453,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '草原猛犸象 <em>Mammuthus trogontherii</em> 早于真猛犸象出现，体型也显著更大。本复原基于异常巨大的 MNHM PW1947/23 标本，并以它确定模型比例。该动物肩高估计为 4–4.5 米，同时具有适应寒冷环境的浓密毛发和极短尾部。这些特征使它成为更新世欧亚大陆猛犸象演化中的重要阶段。这款科学严谨的 1:40 比例模型尺寸为 15.5 × 19 厘米。',
       specimenBasis: 'MNHM PW1947/23（迄今为止发现的最大猛犸象）',
       facts: [['模型尺寸', '15.5 × 19 厘米'], ['属', 'Mammuthus'], ['种', 'M. trogontherii'], ['肩高', '400–450 cm'], ['时代', '中–晚更新世'], ['地点', '欧亚大陆']],
-      images: ['../../assets/products/official-hires/steppe-mammoth.jpg', '../../assets/products/official-hires/steppe-mammoth-2.jpg', '../../assets/products/official-hires/steppe-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/steppe-mammoth',
     },
   };

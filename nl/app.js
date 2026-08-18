@@ -292,7 +292,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Paraceratherium grangeri</em> was een reusachtige onevenhoevige uit het Oligoceen, verwant aan de moderne neushoorn en een van de grootste bekende landzoogdieren. Deze reconstructie is gebaseerd op AMNH 18650, AMNH 26387 en AMNH 26175, en het model is geschaald naar AMNH 26175, het grootste gedocumenteerde exemplaar. De gecombineerde gegevens van deze exemplaren bepaalden zijn buitengewone hoogte, relatief slanke proporties en paardachtige profiel. Het wetenschappelijk onderbouwde schaalmodel van 1:35 representeert een dier met een geschatte schouderhoogte van 4,4 meter. Het voltooide model meet 23 × 14 cm.',
       specimenBasis: 'AMNH 18650; 26387 en 26175 (geschaald naar AMNH 26175, de grootste gerapporteerde)',
       facts: [['Afmetingen van het model', '23 × 14 cm'], ['Geslacht', 'Paraceratherium'], ['Soort', 'P. grangeri'], ['Schouderhoogte', '360–440 cm'], ['Tijdperk', 'Vroeg Oligoceen'], ['Plaats', 'Oost-Azië']],
-      images: ['../../assets/products/official-hires/paraceratherium.jpg', '../../assets/products/official-hires/paraceratherium-2.jpg', '../../assets/products/official-hires/paraceratherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/paraceratherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-3.jpg'],
     },
     'anancus-arvernensis': {
       title: 'Anancus',
@@ -303,7 +303,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Anancus arvernensis</em> was een sterk gespecialiseerde tetralofodonte gomfotheriër die van het Laat-Mioceen tot het Vroeg-Pleistoceen in Europa voorkwam. Deze reconstructie is gebaseerd op IGF 319 en IGB 276; hun anatomie bepaalde de hoge, olifantachtige schedelkoepel, het robuuste lichaam en de opvallende bovenste slagtanden. Bij het levende dier konden deze vrijwel rechte slagtanden ongeveer 3,7 meter lang worden, terwijl onderste slagtanden volledig ontbraken. Het wetenschappelijk onderbouwde Eofauna-model op schaal 1:35 stelt een dier voor met een geschatte schouderhoogte van 2,35–2,8 meter en meet 21 × 8,5 cm.',
       specimenBasis: 'IGF 319 en IGB 276',
       facts: [['Afmetingen van het model', '21 × 8,5 cm'], ['Geslacht', 'Anancus'], ['Soort', 'A. arvernensis'], ['Schouderhoogte', '235–280 cm'], ['Tijdperk', 'Laat Mioceen-Vroeg Pleistoceen'], ['Plaats', 'Europa']],
-      images: ['../../assets/products/official-hires/anancus.jpg', '../../assets/products/official-hires/anancus-2.jpg', '../../assets/products/official-hires/anancus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/anancus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-3.jpg'],
     },
     'ankylosaurus-magniventris': {
       title: 'Ankylosaurus',
@@ -314,7 +314,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Ankylosaurus magniventris</em> was de grootste bekende ankylosauride en een van de zwaarst gepantserde dinosaurussen. Deze reconstructie is gebaseerd op AMNH 5214, dat de best bekende schedel en staartknots van het geslacht bewaart, samen met de grotere schedel CMN 8880. Deze complementaire exemplaren definieerden de brede proporties van het dier, de lage houding, de vorm van de schedel, de osteodermstructuur en de enorme verdedigingsstaart. Het pantser werd gereconstrueerd als onderdeel van de anatomie van het dier, niet slechts als oppervlakteversiering. Het voltooide model, gemaakt op een schaal van 1:35, meet 23 × 6 cm.',
       specimenBasis: 'AMNH 5214 en CMN 8880',
       facts: [['Afmetingen van het model', '23 × 6 cm'], ['Geslacht', 'Ankylosaurus'], ['Soort', 'A. magniventris'], ['Lengte', '8,7 m'], ['Tijdperk', 'Boven-Krijt'], ['Plaats', 'Noord-Amerika']],
-      images: ['../../assets/products/official-hires/ankylosaurus.jpg', '../../assets/products/official-hires/ankylosaurus-2.jpg', '../../assets/products/official-hires/ankylosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/ankylosaurus-magniventris',
     },
     'american-mastodon': {
@@ -327,7 +327,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'De Amerikaanse mastodont, <em>Mammut americanum</em>, behoorde tot de robuustste en meest gespecialiseerde leden van de familie Mammutidae. De Eofauna-reconstructie is gebaseerd op ISM 71.3.261 en opgeschaald naar de grootste Rancholabreaanse exemplaren. Zo worden een goed gedocumenteerde anatomische referentie en gegevens over de bovengrens van de lichaamsgrootte gecombineerd. De verhoudingen weerspiegelen de krachtige bouw van dit Noord-Amerikaanse slurfdier, dat van het Plioceen tot het Pleistoceen leefde. Westelijke populaties zijn onlangs als <em>Mammut pacificum</em> erkend. Het wetenschappelijk onderbouwde model op schaal 1:35 meet 20 × 9,5 cm.',
       specimenBasis: 'ISM 71.3.261 (geschaald naar de grootste Rancholabreaanse exemplaren)',
       facts: [['Afmetingen van het model', '20 × 9,5 cm'], ['Geslacht', 'Mammut'], ['Soort', 'M. americanum'], ['Schouderhoogte', '270–320 cm'], ['Tijdperk', 'Plioceen-Pleistoceen'], ['Plaats', 'Noord-Amerika']],
-      images: ['../../assets/products/official-hires/american-mastodon.jpg', '../../assets/products/official-hires/american-mastodon-2.jpg', '../../assets/products/official-hires/american-mastodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/american-mastodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/american-mastodon',
     },
     'columbian-mammoth': {
@@ -339,7 +339,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'De Colombiaanse mammoet, <em>Mammuthus columbi</em>, was een grote mammoet die endemisch was voor Noord-Amerika tijdens het Midden- en Laat-Pleistoceen. Deze reconstructie gebruikt DMNS 1359 als primaire anatomische referentie en is geschaald naar het uitzonderlijk grote exemplaar UNSM 5-9-22, bekend als ‘Archie’. Deze aanpak combineert de anatomie van het referentieskelet met wetenschappelijke gegevens over een grotere lichaamsgrootte bij de soort, geschat op tussen de 3,7 en 4,2 meter schouderhoogte. Oud DNA wijst erop dat Colombiaanse mammoeten zijn ontstaan door hybridisatie tussen de steppemammoet en de wolharige mammoet. Het wetenschappelijk onderbouwde, afgewerkte schaalmodel 1:35 meet 21 × 12 cm.',
       specimenBasis: 'DMNS 1359 (geschaald naar UNSM 5-9-22 ‘Archie’)',
       facts: [['Afmetingen van het model', '21 × 12 cm'], ['Geslacht', 'Mammuthus'], ['Soort', 'M. columbi'], ['Schouderhoogte', '370–420 cm'], ['Tijdperk', 'Midden–Laat-Pleistoceen'], ['Plaats', 'Noord-Amerika']],
-      images: ['../../assets/products/official-hires/columbian-mammoth.jpg', '../../assets/products/official-hires/columbian-mammoth-2.jpg', '../../assets/products/official-hires/columbian-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/columbian-mammoth',
     },
     'tyrannosaurus-sue': {
@@ -352,7 +352,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Deze reconstructie van een van de grootste bekende landroofdieren is gebaseerd op FMNH PR 2081, het uitzonderlijk complete exemplaar dat bekendstaat als SUE. De skeletverhoudingen zijn vertaald naar een wetenschappelijk onderbouwde reconstructie van de spieren, het lichaamsvolume en de uiterlijke vorm, resulterend in een model op schaal 1:35 van 33 × 13 cm. Het model vertegenwoordigt een relatief vroege vorm van het geslacht waarvoor de naam <em>Tyrannosaurus imperator</em> is voorgesteld, hoewel deze taxonomische interpretatie onderwerp van discussie blijft. Eofauna presenteert het daarom voorzichtig als <em>Tyrannosaurus imperator / rex</em>, zonder de voorgestelde classificatie als definitief te beschouwen.',
       specimenBasis: 'FMNH PR 2081',
       facts: [['Afmetingen van het model', '33 × 13 cm'], ['Geslacht', 'Tyrannosaurus'], ['Soort', 'T. imperator / rex'], ['Lengte', '12,5 m'], ['Tijdperk', 'Boven-Krijt'], ['Plaats', 'Noord-Amerika']],
-      images: ['../../assets/products/official-hires/tyrannosaurus-sue.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-2.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/tyrannosaurus-sue',
     },
     konobelodon: {
@@ -364,7 +364,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Konobelodon atticus</em> was een van de grootste en meest gespecialiseerde amebelodontiden en vertegenwoordigde de laatste Europese fase van de lijn van slurfdieren met schopvormige slagtanden. De Eofauna-reconstructie is gebaseerd op materiaal uit Pestszentlőrinc en weerspiegelt de kenmerkende combinatie van enorme, relatief rechte bovenste slagtanden en grote, dorsoventraal afgeplatte slagtanden in de onderkaak. Deze structuren zijn opgenomen in een volledige lichaamsreconstructie van een dier met een schouderhoogte van ongeveer 3,3 meter. Het wetenschappelijk onderbouwde model op schaal 1:35 meet 23 × 11 cm.',
       specimenBasis: 'Pestszentlőrinc',
       facts: [['Afmetingen van het model', '23 × 11 cm'], ['Geslacht', 'Konobelodon'], ['Soort', 'K. atticus'], ['Schouderhoogte', '330 cm'], ['Tijdperk', 'Laat Mioceen–Vroeg-Plioceen'], ['Plaats', 'Europa en waarschijnlijk Noord-Afrika']],
-      images: ['../../assets/products/official-hires/konobelodon.jpg', '../../assets/products/official-hires/konobelodon-2.jpg', '../../assets/products/official-hires/konobelodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/konobelodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/konobelodon',
     },
     'diplodocus-carnegii': {
@@ -377,7 +377,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Diplodocus carnegii</em> is een van de bekendste sauropoden en wordt gekenmerkt door een langgerekt lichaam en een uitzonderlijke staart van ongeveer 15,5 meter. De reconstructie van Eofauna is voornamelijk gebaseerd op het holotype CM 84 en werd ontwikkeld vanuit een driedimensionale reconstructie van het bewegingsapparaat, gepubliceerd in een <a href="https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24574" target="_blank" rel="noreferrer">peer-reviewed wetenschappelijke studie</a>. Het proces verliep van een skeletmodel dat bot voor bot werd opgebouwd, via spieren en lichaamsvolume, naar de uiterlijke vorm van het levende dier. Dit wetenschappelijk nauwkeurige model op schaal 1:40 stelt een totale lichaamslengte van ongeveer 26 meter voor en meet 62 × 11 cm.',
       specimenBasis: 'Grotendeels gebaseerd op het holotype (CM 84)',
       facts: [['Afmetingen van het model', '62 × 11 cm'], ['Geslacht', 'Diplodocus'], ['Soort', 'D. carnegii'], ['Lengte', '26 m'], ['Tijdperk', 'Laat-Jura'], ['Plaats', 'Noord-Amerika']],
-      images: ['../../assets/products/official-hires/diplodocus.jpg', '../../assets/products/official-hires/diplodocus-2.jpg', '../../assets/products/official-hires/diplodocus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/diplodocus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/diplodocus-carnegii',
     },
     'triceratops-sp': {
@@ -392,7 +392,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       specimenBasis: 'MOR 3027 en UCMP 128561 (opgeschaald naar UCMP 128561)',
       facts: [['Afmetingen van het model', '13,5 × 20 cm'], ['Geslacht', 'Triceratops'], ['Soort', 'T. sp.'], ['Heuphoogte', '300 cm'], ['Tijdperk', 'Boven-Krijt'], ['Plaats', 'Noord-Amerika']],
       factsHtml: { 'Soort': '<em>T.</em> <span class="taxon-qualifier">sp.</span>' },
-      images: ['../../assets/products/official-hires/triceratops.jpg', '../../assets/products/official-hires/triceratops-2.jpg', '../../assets/products/official-hires/triceratops-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/triceratops.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/triceratops-sp',
       note: 'Dit pvc-model is verkrijgbaar in twee kleurvarianten en wordt geleverd met een extra verzamel- of speelkaart.',
     },
@@ -405,7 +405,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Deinotherium giganteum</em> was een van de grootste leden van zijn familie en leefde in Europa tijdens het Midden- en Laat-Mioceen. Deze reconstructie is gebaseerd op materiaal uit Kettlasbrunn en Eppelsheim, dat de hoge lichaamsverhoudingen en anatomie bepaalde. Anders dan moderne olifanten had <em>Deinotherium</em> karakteristieke, neerwaarts gebogen slagtanden in de onderkaak, onder een relatief korte slurf, en verschillende aanpassingen voor een beweeglijke lichaamsbouw. Het wetenschappelijk onderbouwde model op schaal 1:35 stelt een dier voor met een schouderhoogte van ongeveer 3,7–4,1 meter en meet 13 × 20 cm.',
       specimenBasis: 'Kettlasbrunn en Eppelsheim',
       facts: [['Afmetingen van het model', '13 × 20 cm'], ['Geslacht', 'Deinotherium'], ['Soort', 'D. giganteum'], ['Schouderhoogte', '370–410 cm'], ['Tijdperk', 'Midden–Laat-Mioceen'], ['Plaats', 'Europa']],
-      images: ['../../assets/products/official-hires/deinotherium.jpg', '../../assets/products/official-hires/deinotherium-2.jpg', '../../assets/products/official-hires/deinotherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/deinotherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/deinotherium',
     },
     atlasaurus: {
@@ -417,7 +417,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Atlasaurus imelakei</em> was een basale neosauropode uit het Midden-Jura van Noord-Afrika, bekend van één vrijwel compleet skelet dat in Marokko is gevonden. De reconstructie van Eofauna is gebaseerd op dit type-exemplaar en behoudt de ongebruikelijke verhoudingen die het geslacht kenmerken. De nek was relatief kort voor een sauropode, terwijl de lange, goed geproportioneerde ledematen wijzen op een hogere snelheid dan bij veel verwante vormen. Het wetenschappelijk onderbouwde model op schaal 1:40 stelt een dier van ongeveer 15,5 meter lang voor en meet 22,5 × 30 cm.',
       specimenBasis: 'Type-exemplaar',
       facts: [['Afmetingen van het model', '22,5 × 30 cm'], ['Geslacht', 'Atlasaurus'], ['Soort', 'A. imelakei'], ['Lengte', '15,5 m'], ['Tijdperk', 'Midden-Jura'], ['Plaats', 'Noord-Afrika']],
-      images: ['../../assets/products/official-hires/atlasaurus.jpg', '../../assets/products/official-hires/atlasaurus-2.jpg', '../../assets/products/official-hires/atlasaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/atlasaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/atlasaurus',
     },
     giganotosaurus: {
@@ -429,7 +429,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Een van de grootste bekende landroofdieren. Deze reconstructie gebruikt het holotype MUCPv-CH1 als belangrijkste anatomische basis en is opgeschaald naar het grotere individu MUCPv-95, dat bekend is van een onvolledige onderkaak. Deze aanpak behoudt de anatomie die door het completere exemplaar is gedocumenteerd en houdt tegelijk rekening met gegevens over een grotere lichaamsomvang. Het skelet, de spieren en het uitwendige lichaamsvolume zijn gereconstrueerd volgens het wetenschappelijk onderbouwde proces van Eofauna. Het voltooide model op schaal 1:35 stelt een dier van ongeveer 12–13 meter lang voor en meet 38 × 11 cm.',
       specimenBasis: 'MUCPv-CH1 (opgeschaald naar MUCPv-95)',
       facts: [['Afmetingen van het model', '38 × 11 cm'], ['Geslacht', 'Giganotosaurus'], ['Soort', 'G. carolinii'], ['Lengte', '12–13 m'], ['Tijdperk', 'Vroeg-Laat-Krijt'], ['Plaats', 'Zuid-Amerika']],
-      images: ['../../assets/products/official-hires/giganotosaurus.jpg', '../../assets/products/official-hires/giganotosaurus-2.jpg', '../../assets/products/official-hires/giganotosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/giganotosaurus',
     },
     'straight-tusked-elephant': {
@@ -441,7 +441,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'De bosolifant, <em>Palaeoloxodon antiquus</em>, was een van de robuustste bekende olifantensoorten en leefde in Europa tijdens het Midden- en Laat-Pleistoceen. De reconstructie van Eofauna is gebaseerd op de exemplaren 152-E9, 175-E23A en 175-E23B. Hun anatomie bepaalde de massieve lichaamsbouw, de zeer lange en relatief rechte slagtanden en de uitzonderlijk krachtige spieren die verbonden waren met de kenmerkende voorhoofdskam. De soort is nauw verwant aan de huidige Afrikaanse bosolifant. Het wetenschappelijk onderbouwde model op schaal 1:35 stelt een dier met een geschatte schouderhoogte van 4 meter voor en meet 12,5 × 24 cm.',
       specimenBasis: '152-E9 / 175-E23A / 175-E23B',
       facts: [['Afmetingen van het model', '12,5 × 24 cm'], ['Geslacht', 'Palaeoloxodon'], ['Soort', 'P. antiquus'], ['Schouderhoogte', '400–420 cm'], ['Tijdperk', 'Midden–Laat-Pleistoceen'], ['Plaats', 'Europa']],
-      images: ['../../assets/products/official-hires/straight-tusked-elephant.jpg', '../../assets/products/official-hires/straight-tusked-elephant-2.jpg', '../../assets/products/official-hires/straight-tusked-elephant-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/straight-tusked-elephant',
     },
     'steppe-mammoth': {
@@ -453,7 +453,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'De steppemammoet, <em>Mammuthus trogontherii</em>, ging de wolharige mammoet voor en bereikte een aanzienlijk grotere lichaamsgrootte. Deze reconstructie is gebaseerd op MNHM PW1947/23, een uitzonderlijk groot exemplaar dat gebruikt werd om de verhoudingen van het model vast te stellen. Het dier combineerde een geschatte schouderhoogte van 4–4,5 meter met aanpassingen aan koude klimaten, zoals een dichte vacht en een zeer korte staart. Deze kenmerken onderscheiden het als een belangrijke fase in de evolutie van mammoeten in het Pleistoceen in Eurazië. Het wetenschappelijk onderbouwde, afgewerkte schaalmodel 1:40 meet 15,5 × 19 cm.',
       specimenBasis: 'MNHM PW1947/23 (de grootste mammoet ooit gevonden)',
       facts: [['Afmetingen van het model', '15,5 × 19 cm'], ['Geslacht', 'Mammuthus'], ['Soort', 'M. trogontherii'], ['Schouderhoogte', '400–450 cm'], ['Tijdperk', 'Midden–Laat-Pleistoceen'], ['Plaats', 'Eurazië']],
-      images: ['../../assets/products/official-hires/steppe-mammoth.jpg', '../../assets/products/official-hires/steppe-mammoth-2.jpg', '../../assets/products/official-hires/steppe-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/steppe-mammoth',
     },
   };

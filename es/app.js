@@ -292,7 +292,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Paraceratherium grangeri</em> fue un perisodáctilo gigantesco del Oligoceno, emparentado con los rinocerontes actuales y uno de los mayores mamíferos terrestres conocidos. Esta reconstrucción se basa en AMNH 18650, AMNH 26387 y AMNH 26175, y el modelo está escalado a AMNH 26175, el mayor ejemplar documentado. Los datos combinados de estos ejemplares permitieron determinar su extraordinaria altura, sus proporciones relativamente gráciles y su perfil externo semejante al de un caballo. El modelo a escala 1:35, fundamentado científicamente, representa un animal con una altura a la cruz estimada de 4,4 metros. La figura terminada mide 23 × 14 cm.',
       specimenBasis: 'AMNH 18650, AMNH 26387 y AMNH 26175 (escalado a AMNH 26175, el mayor ejemplar documentado)',
       facts: [['Dimensiones de la figura', '23 × 14 cm'], ['Género', 'Paraceratherium'], ['Especie', 'P. grangeri'], ['Altura a la cruz', '360–440 cm'], ['Época', 'Oligoceno temprano'], ['Procedencia', 'Asia oriental']],
-      images: ['../../assets/products/official-hires/paraceratherium.jpg', '../../assets/products/official-hires/paraceratherium-2.jpg', '../../assets/products/official-hires/paraceratherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/paraceratherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-3.jpg'],
     },
     'anancus-arvernensis': {
       title: 'Anancus',
@@ -303,7 +303,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Anancus arvernensis</em> fue un gonfoterio tetralofodonte muy derivado que se extendió por Europa desde el Mioceno tardío hasta el Pleistoceno temprano. Esta reconstrucción se basa en IGF 319 e IGB 276, cuya anatomía definió su alta bóveda craneal semejante a la de los elefantes, su cuerpo robusto y sus espectaculares colmillos superiores. En vida, estos colmillos casi rectos podían alcanzar unos 3,7 metros, mientras que los inferiores estaban completamente ausentes. La figura de Eofauna, un modelo a escala 1:35 fundamentado científicamente, representa un animal con una altura a la cruz estimada de 2,35–2,8 metros y mide 21 × 8,5 cm.',
       specimenBasis: 'IGF 319 e IGB 276',
       facts: [['Dimensiones de la figura', '21 × 8,5 cm'], ['Género', 'Anancus'], ['Especie', 'A. arvernensis'], ['Altura a la cruz', '235–280 cm'], ['Época', 'Mioceno tardío–Pleistoceno temprano'], ['Procedencia', 'Europa']],
-      images: ['../../assets/products/official-hires/anancus.jpg', '../../assets/products/official-hires/anancus-2.jpg', '../../assets/products/official-hires/anancus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/anancus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-3.jpg'],
     },
     'ankylosaurus-magniventris': {
       title: 'Ankylosaurus',
@@ -314,7 +314,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Ankylosaurus magniventris</em> fue el mayor anquilosáurido conocido y uno de los dinosaurios más fuertemente acorazados. Esta reconstrucción se basa en AMNH 5214, que conserva el cráneo y los elementos de la maza caudal mejor conocidos del género, junto con el cráneo de mayor tamaño CMN 8880. Estos ejemplares complementarios definieron las proporciones anchas del animal, su postura baja, la forma del cráneo, la disposición de los osteodermos y su enorme cola defensiva. La armadura se reconstruyó como parte de la anatomía del animal, no como mera decoración superficial. El modelo terminado, producido a escala 1:35, mide 23 × 6 cm.',
       specimenBasis: 'AMNH 5214 y CMN 8880',
       facts: [['Dimensiones de la figura', '23 × 6 cm'], ['Género', 'Ankylosaurus'], ['Especie', 'A. magniventris'], ['Longitud', '8,7 m'], ['Época', 'Cretácico superior'], ['Procedencia', 'Norteamérica']],
-      images: ['../../assets/products/official-hires/ankylosaurus.jpg', '../../assets/products/official-hires/ankylosaurus-2.jpg', '../../assets/products/official-hires/ankylosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/ankylosaurus-magniventris',
     },
     'american-mastodon': {
@@ -327,7 +327,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'El mastodonte americano, <em>Mammut americanum</em>, fue uno de los miembros más robustos y especializados del linaje de los mamútidos. La reconstrucción de Eofauna se basa en ISM 71.3.261 y está escalada a los mayores ejemplares rancholabreanos, combinando una referencia anatómica bien documentada con los datos sobre el límite superior de tamaño de la especie. Sus proporciones reflejan el potente plan corporal de este proboscídeo norteamericano, que vivió desde el Plioceno hasta el Pleistoceno. Las poblaciones occidentales se han reconocido recientemente como <em>Mammut pacificum</em>. El modelo terminado a escala 1:35, fundamentado científicamente, mide 20 × 9,5 cm.',
       specimenBasis: 'ISM 71.3.261 (escalado a los mayores ejemplares rancholabreanos)',
       facts: [['Dimensiones de la figura', '20 × 9,5 cm'], ['Género', 'Mammut'], ['Especie', 'M. americanum'], ['Altura a la cruz', '270–320 cm'], ['Época', 'Plioceno–Pleistoceno'], ['Procedencia', 'Norteamérica']],
-      images: ['../../assets/products/official-hires/american-mastodon.jpg', '../../assets/products/official-hires/american-mastodon-2.jpg', '../../assets/products/official-hires/american-mastodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/american-mastodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/american-mastodon',
     },
     'columbian-mammoth': {
@@ -339,7 +339,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'El mamut colombino, <em>Mammuthus columbi</em>, fue un gran mamut endémico de Norteamérica durante el Pleistoceno medio y tardío. Esta reconstrucción utiliza DMNS 1359 como principal referencia anatómica y está escalada al ejemplar excepcionalmente grande UNSM 5-9-22, conocido como «Archie». Este enfoque combina la anatomía del esqueleto de referencia con los datos sobre un mayor tamaño corporal en la especie, estimado entre 3,7 y 4,2 metros a la cruz. El ADN antiguo indica que los mamuts colombinos surgieron por hibridación entre los linajes del mamut de la estepa y el mamut lanudo. El modelo terminado a escala 1:35, fundamentado científicamente, mide 21 × 12 cm.',
       specimenBasis: 'DMNS 1359 (escalado a UNSM 5-9-22, «Archie»)',
       facts: [['Dimensiones de la figura', '21 × 12 cm'], ['Género', 'Mammuthus'], ['Especie', 'M. columbi'], ['Altura a la cruz', '370–420 cm'], ['Época', 'Pleistoceno medio–tardío'], ['Procedencia', 'Norteamérica']],
-      images: ['../../assets/products/official-hires/columbian-mammoth.jpg', '../../assets/products/official-hires/columbian-mammoth-2.jpg', '../../assets/products/official-hires/columbian-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/columbian-mammoth',
     },
     'tyrannosaurus-sue': {
@@ -352,7 +352,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Uno de los mayores depredadores terrestres conocidos, esta reconstrucción se basa en FMNH PR 2081, el ejemplar excepcionalmente completo conocido como SUE. Sus proporciones esqueléticas se trasladaron a una reconstrucción de la musculatura, el volumen corporal y la forma externa fundamentada científicamente para crear un modelo a escala 1:35 que mide 33 × 13 cm. La figura representa una forma comparativamente temprana del género que se ha propuesto como <em>Tyrannosaurus imperator</em>, aunque esta interpretación taxonómica sigue siendo objeto de debate. Por ello, Eofauna la presenta con cautela como <em>Tyrannosaurus imperator / rex</em>, sin tratar la clasificación propuesta como una cuestión resuelta.',
       specimenBasis: 'FMNH PR 2081',
       facts: [['Dimensiones de la figura', '33 × 13 cm'], ['Género', 'Tyrannosaurus'], ['Especie', 'T. imperator / rex'], ['Longitud', '12,5 m'], ['Época', 'Cretácico superior'], ['Procedencia', 'Norteamérica']],
-      images: ['../../assets/products/official-hires/tyrannosaurus-sue.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-2.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/tyrannosaurus-sue',
     },
     konobelodon: {
@@ -364,7 +364,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Konobelodon atticus</em> fue uno de los amebelodóntidos de mayor tamaño y más especializados, y representa la etapa europea final del linaje de los proboscídeos con colmillos en pala. La reconstrucción de Eofauna se basa en material de Pestszentlőrinc y refleja la particular combinación del animal: enormes colmillos superiores relativamente rectos y gigantescos colmillos mandibulares aplanados dorsoventralmente. Estas estructuras distintivas se integraron en una reconstrucción corporal completa que representa un animal de aproximadamente 3,3 metros de altura a la cruz. El modelo terminado a escala 1:35, fundamentado científicamente, mide 23 × 11 cm.',
       specimenBasis: 'Pestszentlőrinc',
       facts: [['Dimensiones de la figura', '23 × 11 cm'], ['Género', 'Konobelodon'], ['Especie', 'K. atticus'], ['Altura a la cruz', '330 cm'], ['Época', 'Mioceno tardío–Plioceno temprano'], ['Procedencia', 'Europa y, probablemente, el norte de África']],
-      images: ['../../assets/products/official-hires/konobelodon.jpg', '../../assets/products/official-hires/konobelodon-2.jpg', '../../assets/products/official-hires/konobelodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/konobelodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/konobelodon',
     },
     'diplodocus-carnegii': {
@@ -377,7 +377,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Diplodocus carnegii</em> es uno de los saurópodos más reconocibles, caracterizado por un cuerpo alargado y una cola excepcional de unos 15,5 metros. La reconstrucción de Eofauna se basa principalmente en el holotipo CM 84 y se desarrolló a partir de una reconstrucción musculoesquelética tridimensional publicada en un <a href="https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24574" target="_blank" rel="noreferrer">estudio científico revisado por pares</a>. El proceso avanzó desde un modelo esquelético hueso a hueso, pasando por la musculatura y el volumen corporal, hasta la forma externa del animal en vida. Este modelo científicamente riguroso a escala 1:40 representa una longitud corporal total de unos 26 metros y mide 62 × 11 cm.',
       specimenBasis: 'Basada principalmente en el holotipo (CM 84)',
       facts: [['Dimensiones de la figura', '62 × 11 cm'], ['Género', 'Diplodocus'], ['Especie', 'D. carnegii'], ['Longitud', '26 m'], ['Época', 'Jurásico tardío'], ['Procedencia', 'Norteamérica']],
-      images: ['../../assets/products/official-hires/diplodocus.jpg', '../../assets/products/official-hires/diplodocus-2.jpg', '../../assets/products/official-hires/diplodocus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/diplodocus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/diplodocus-carnegii',
     },
     'triceratops-sp': {
@@ -392,7 +392,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       specimenBasis: 'MOR 3027 y UCMP 128561 (escalado a UCMP 128561)',
       facts: [['Dimensiones de la figura', '13,5 × 20 cm'], ['Género', 'Triceratops'], ['Especie', 'T. sp.'], ['Altura a la cadera', '300 cm'], ['Época', 'Cretácico superior'], ['Procedencia', 'Norteamérica']],
       factsHtml: { 'Especie': '<em>T.</em> <span class="taxon-qualifier">sp.</span>' },
-      images: ['../../assets/products/official-hires/triceratops.jpg', '../../assets/products/official-hires/triceratops-2.jpg', '../../assets/products/official-hires/triceratops-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/triceratops.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/triceratops-sp',
       note: 'Esta figura de PVC está disponible en dos variantes de color e incluye una tarjeta adicional coleccionable o de juego.',
     },
@@ -405,7 +405,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Deinotherium giganteum</em> fue uno de los miembros de mayor tamaño de su familia y habitó Europa durante el Mioceno medio y tardío. Esta reconstrucción se basa en material de Kettlasbrunn y Eppelsheim, cuyos datos permitieron determinar su gran tamaño, sus proporciones y su anatomía. A diferencia de los elefantes actuales, <em>Deinotherium</em> llevaba sus característicos colmillos en la mandíbula inferior, curvados hacia abajo bajo una trompa comparativamente corta, y presentaba varias adaptaciones asociadas a un plan corporal más cursorial. El modelo terminado a escala 1:35, fundamentado científicamente, representa un animal de aproximadamente 3,7–4,1 metros de altura a la cruz y mide 13 × 20 cm.',
       specimenBasis: 'Kettlasbrunn y Eppelsheim',
       facts: [['Dimensiones de la figura', '13 × 20 cm'], ['Género', 'Deinotherium'], ['Especie', 'D. giganteum'], ['Altura a la cruz', '370–410 cm'], ['Época', 'Mioceno medio–tardío'], ['Procedencia', 'Europa']],
-      images: ['../../assets/products/official-hires/deinotherium.jpg', '../../assets/products/official-hires/deinotherium-2.jpg', '../../assets/products/official-hires/deinotherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/deinotherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/deinotherium',
     },
     atlasaurus: {
@@ -417,7 +417,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Atlasaurus imelakei</em> fue un neosaurópodo primitivo del Jurásico medio del norte de África, conocido por un único esqueleto casi completo descubierto en Marruecos. La reconstrucción de Eofauna se fundamenta en este ejemplar tipo, que conserva las proporciones inusuales que distinguen al género. Su cuello era relativamente corto para un saurópodo, mientras que sus extremidades alargadas y bien proporcionadas sugieren una velocidad superior a la de muchas formas emparentadas. El modelo terminado a escala 1:40, fundamentado científicamente, representa un animal de unos 15,5 metros de longitud y mide 22,5 × 30 cm.',
       specimenBasis: 'Ejemplar tipo',
       facts: [['Dimensiones de la figura', '22,5 × 30 cm'], ['Género', 'Atlasaurus'], ['Especie', 'A. imelakei'], ['Longitud', '15,5 m'], ['Época', 'Jurásico medio'], ['Procedencia', 'Norte de África']],
-      images: ['../../assets/products/official-hires/atlasaurus.jpg', '../../assets/products/official-hires/atlasaurus-2.jpg', '../../assets/products/official-hires/atlasaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/atlasaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/atlasaurus',
     },
     giganotosaurus: {
@@ -429,7 +429,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Uno de los mayores depredadores terrestres conocidos, esta reconstrucción utiliza el holotipo MUCPv-CH1 como principal base anatómica y está escalada al individuo de mayor tamaño MUCPv-95, conocido por una mandíbula inferior incompleta. Este enfoque conserva la anatomía documentada por el ejemplar más completo y refleja al mismo tiempo los datos sobre un mayor tamaño corporal. El esqueleto, la musculatura y los volúmenes externos se reconstruyeron mediante el proceso científicamente fundamentado de Eofauna. El modelo terminado a escala 1:35 representa un animal de unos 12–13 metros de longitud y mide 38 × 11 cm.',
       specimenBasis: 'MUCPv-CH1 (escalado al ejemplar MUCPv-95)',
       facts: [['Dimensiones de la figura', '38 × 11 cm'], ['Género', 'Giganotosaurus'], ['Especie', 'G. carolinii'], ['Longitud', '12–13 m'], ['Época', 'inicio del Cretácico superior'], ['Procedencia', 'Sudamérica']],
-      images: ['../../assets/products/official-hires/giganotosaurus.jpg', '../../assets/products/official-hires/giganotosaurus-2.jpg', '../../assets/products/official-hires/giganotosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/giganotosaurus',
     },
     'straight-tusked-elephant': {
@@ -441,7 +441,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'El elefante de colmillos rectos, <em>Palaeoloxodon antiquus</em>, fue una de las especies de elefantes más robustas conocidas y habitó Europa durante el Pleistoceno medio y tardío. La reconstrucción de Eofauna se basa en los ejemplares 152-E9, 175-E23A y 175-E23B. Su anatomía definió el cuerpo macizo del animal, sus colmillos muy largos y relativamente rectos y la extraordinaria musculatura asociada a su característica cresta frontal. La especie está estrechamente emparentada con el actual elefante africano de bosque. El modelo terminado a escala 1:35, fundamentado científicamente, representa una altura a la cruz estimada de 4 metros y mide 12,5 × 24 cm.',
       specimenBasis: '152-E9 / 175-E23A / 175-E23B',
       facts: [['Dimensiones de la figura', '12,5 × 24 cm'], ['Género', 'Palaeoloxodon'], ['Especie', 'P. antiquus'], ['Altura a la cruz', '400–420 cm'], ['Época', 'Pleistoceno medio–tardío'], ['Procedencia', 'Europa']],
-      images: ['../../assets/products/official-hires/straight-tusked-elephant.jpg', '../../assets/products/official-hires/straight-tusked-elephant-2.jpg', '../../assets/products/official-hires/straight-tusked-elephant-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/straight-tusked-elephant',
     },
     'steppe-mammoth': {
@@ -453,7 +453,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'El mamut de la estepa, <em>Mammuthus trogontherii</em>, precedió al mamut lanudo y alcanzó un tamaño corporal considerablemente mayor. Esta reconstrucción se basa en MNHM PW1947/23, un ejemplar excepcionalmente grande utilizado para establecer las proporciones del modelo. El animal combinaba una altura a la cruz estimada de 4–4,5 metros con adaptaciones al frío, como un pelaje denso y una cola muy corta. Estos rasgos lo distinguen como una etapa importante de la evolución de los mamuts en la Eurasia pleistocena. El modelo terminado a escala 1:40, fundamentado científicamente, mide 15,5 × 19 cm.',
       specimenBasis: 'MNHM PW1947/23 (el mamut de mayor tamaño hallado hasta la fecha)',
       facts: [['Dimensiones de la figura', '15,5 × 19 cm'], ['Género', 'Mammuthus'], ['Especie', 'M. trogontherii'], ['Altura a la cruz', '400–450 cm'], ['Época', 'Pleistoceno medio–tardío'], ['Procedencia', 'Eurasia']],
-      images: ['../../assets/products/official-hires/steppe-mammoth.jpg', '../../assets/products/official-hires/steppe-mammoth-2.jpg', '../../assets/products/official-hires/steppe-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/steppe-mammoth',
     },
   };

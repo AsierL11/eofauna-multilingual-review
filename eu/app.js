@@ -292,7 +292,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Paraceratherium grangeri</em> Oligozenoko perisodaktilo erraldoia izan zen, egungo errinozeroen ahaidea eta ezagutzen diren lehorreko ugaztunik handienetako bat. Berreraikuntza hau AMNH 18650, AMNH 26387 eta AMNH 26175 aleetan oinarritzen da, eta modeloa dokumentatutako alerik handiena den AMNH 26175 alera eskalatu da. Ale horien ebidentzia bateratuak animaliaren aparteko altuera, proportzio nahiko lirainak eta zaldi baten antzeko kanpo-profila definitu zituen. Oinarri zientifikoko 1:35 eskalako modeloak 4,4 metro inguruko sorbaldako altuera zuen animalia irudikatzen du. Amaitutako figurak 23 × 14 cm neurtzen du.',
       specimenBasis: 'AMNH 18650, AMNH 26387 eta AMNH 26175 (dokumentatutako handiena den AMNH 26175 alera eskalatua)',
       facts: [['Figuraren neurriak', '23 × 14 cm'], ['Generoa', 'Paraceratherium'], ['Espeziea', 'P. grangeri'], ['Sorbaldako altuera', '360–440 cm'], ['Aroa', 'Oligozeno goiztiarra'], ['Jatorria', 'Ekialdeko Asia']],
-      images: ['../../assets/products/official-hires/paraceratherium.jpg', '../../assets/products/official-hires/paraceratherium-2.jpg', '../../assets/products/official-hires/paraceratherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/paraceratherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/paraceratherium-3.jpg'],
     },
     'anancus-arvernensis': {
       title: 'Anancus',
@@ -303,7 +303,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Anancus arvernensis</em> oso eratorria zen gonfoterio tetralofodontoa izan zen, Europan Miozeno berantiarretik Pleistozeno goiztiarrera hedatu zena. Berreraikuntza IGF 319 eta IGB 276 aleetan oinarritzen da; haien anatomiak elefanteen antzeko garezur-ganga altua, gorputz sendoa eta goiko letagin ikusgarriak definitu zituen. Bizirik zegoenean, ia zuzenak ziren letagin horiek 3,7 metro ingurura irits zitezkeen, eta beheko letaginik ez zuen. Eofaunaren oinarri zientifikoko 1:35 eskalako figurak 2,35–2,8 metroko sorbaldako altuera zuen animalia irudikatzen du eta 21 × 8,5 cm neurtzen du.',
       specimenBasis: 'IGF 319 eta IGB 276',
       facts: [['Figuraren neurriak', '21 × 8,5 cm'], ['Generoa', 'Anancus'], ['Espeziea', 'A. arvernensis'], ['Sorbaldako altuera', '235–280 cm'], ['Aroa', 'Miozeno berantiarra–Pleistozeno goiztiarra'], ['Jatorria', 'Europa']],
-      images: ['../../assets/products/official-hires/anancus.jpg', '../../assets/products/official-hires/anancus-2.jpg', '../../assets/products/official-hires/anancus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/anancus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/anancus-3.jpg'],
     },
     'ankylosaurus-magniventris': {
       title: 'Ankylosaurus',
@@ -314,7 +314,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Ankylosaurus magniventris</em> ezagutzen den ankilosauridorik handiena eta koraza sendoena zuten dinosauroetako bat izan zen. Berreraikuntza AMNH 5214 alean oinarritzen da —generoan hobekien ezagutzen diren garezurra eta isats-mailua gordetzen baititu—, eta CMN 8880 garezur handiagoarekin osatzen da. Ale osagarri horiek animaliaren proportzio zabalak, jarrera baxua, garezurraren forma, osteodermoen antolaketa eta defentsarako isats erraldoia definitu zituzten. Koraza animaliaren anatomiaren parte gisa berreraiki zen, ez gainazaleko apaingarri huts gisa. 1:35 eskalan egindako modeloak 23 × 6 cm neurtzen du.',
       specimenBasis: 'AMNH 5214 eta CMN 8880',
       facts: [['Figuraren neurriak', '23 × 6 cm'], ['Generoa', 'Ankylosaurus'], ['Espeziea', 'A. magniventris'], ['Luzera', '8,7 m'], ['Aroa', 'Goi Kretazeoa'], ['Jatorria', 'Ipar Amerika']],
-      images: ['../../assets/products/official-hires/ankylosaurus.jpg', '../../assets/products/official-hires/ankylosaurus-2.jpg', '../../assets/products/official-hires/ankylosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/ankylosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/ankylosaurus-magniventris',
     },
     'american-mastodon': {
@@ -327,7 +327,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Mastodonte amerikarra, <em>Mammut americanum</em>, mamutidoen leinuko kide sendo eta espezializatuenetako bat izan zen. Eofaunaren berreraikuntza ISM 71.3.261 alean oinarritzen da eta Rancholabrearreko ale handienetara eskalatuta dago; horrela, erreferentzia anatomiko ongi dokumentatua eta espeziearen goiko tamaina-mugaren ebidentzia uztartzen dira. Proportzioek Ipar Amerikako proboszideo honen gorputz-plan indartsua islatzen dute; Pliozenotik Pleistozenora bizi izan zen. Mendebaldeko populazioak <em>Mammut pacificum</em> gisa aitortu dira berriki. Oinarri zientifikoko 1:35 eskalako modeloak 20 × 9,5 cm neurtzen du.',
       specimenBasis: 'ISM 71.3.261 (Rancholabrearreko ale handienetara eskalatua)',
       facts: [['Figuraren neurriak', '20 × 9,5 cm'], ['Generoa', 'Mammut'], ['Espeziea', 'M. americanum'], ['Sorbaldako altuera', '270–320 cm'], ['Aroa', 'Pliozenoa–Pleistozenoa'], ['Jatorria', 'Ipar Amerika']],
-      images: ['../../assets/products/official-hires/american-mastodon.jpg', '../../assets/products/official-hires/american-mastodon-2.jpg', '../../assets/products/official-hires/american-mastodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/american-mastodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/american-mastodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/american-mastodon',
     },
     'columbian-mammoth': {
@@ -339,7 +339,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Kolonbiar mamuta, <em>Mammuthus columbi</em>, Ipar Amerikako mamut endemiko handia izan zen Erdi eta Goi Pleistozenoan. Berreraikuntzak DMNS 1359 erabiltzen du erreferentzia anatomiko nagusi gisa eta «Archie» izenez ezagutzen den UNSM 5-9-22 ale bereziki handira eskalatuta dago. Ikuspegi horrek erreferentzia-eskeletoaren anatomia eta espeziearen gorputz-tamaina handiagoaren ebidentzia uztartzen ditu; sorbaldako altuera 3,7 eta 4,2 metro artekoa zen. Antzinako DNAk adierazten du kolonbiar mamutak estepako mamutaren eta mamut iletsuaren leinuen arteko hibridaziotik sortu zirela. Oinarri zientifikoko 1:35 eskalako modeloak 21 × 12 cm neurtzen du.',
       specimenBasis: 'DMNS 1359 (UNSM 5-9-22 «Archie» alera eskalatua)',
       facts: [['Figuraren neurriak', '21 × 12 cm'], ['Generoa', 'Mammuthus'], ['Espeziea', 'M. columbi'], ['Sorbaldako altuera', '370–420 cm'], ['Aroa', 'Erdi Pleistozenoa–Pleistozeno berantiarra'], ['Jatorria', 'Ipar Amerika']],
-      images: ['../../assets/products/official-hires/columbian-mammoth.jpg', '../../assets/products/official-hires/columbian-mammoth-2.jpg', '../../assets/products/official-hires/columbian-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/columbian-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/columbian-mammoth',
     },
     'tyrannosaurus-sue': {
@@ -352,7 +352,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Ezagutzen den lehorreko harraparirik handienetako baten berreraikuntza hau FMNH PR 2081 alean oinarritzen da, SUE izenez ezagutzen den aparteko ale osoan. Haren eskeleto-proportzioak ebidentziak gidatutako muskulaturaren, gorputz-bolumenaren eta kanpo-formaren berreraikuntzara eraman ziren, 33 × 13 cm neurtzen duen 1:35 eskalako modeloa sortzeko. Figurak generoaren forma nahiko goiztiar bat irudikatzen du, <em>Tyrannosaurus imperator</em> izendatzea proposatu dena, nahiz eta interpretazio taxonomiko hori eztabaidagai den oraindik. Horregatik, Eofaunak zuhurtziaz aurkezten du <em>Tyrannosaurus imperator / rex</em> gisa, proposatutako sailkapena behin betikotzat hartu gabe.',
       specimenBasis: 'FMNH PR 2081',
       facts: [['Figuraren neurriak', '33 × 13 cm'], ['Generoa', 'Tyrannosaurus'], ['Espeziea', 'T. imperator / rex'], ['Luzera', '12,5 m'], ['Aroa', 'Goi Kretazeoa'], ['Jatorria', 'Ipar Amerika']],
-      images: ['../../assets/products/official-hires/tyrannosaurus-sue.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-2.jpg', '../../assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/tyrannosaurus-sue-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/tyrannosaurus-sue',
     },
     konobelodon: {
@@ -364,7 +364,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Konobelodon atticus</em> amebelodontidorik handienetako eta espezializatuenetako bat izan zen, eta pala-itxurako letaginak zituzten proboszideoen leinuaren Europako azken etapa ordezkatzen du. Eofaunaren berreraikuntza Pestszentlőrinceko materialean oinarritzen da eta animaliaren konbinazio berezia islatzen du: goiko letagin erraldoi nahiko zuzenak eta dortsobentralki zapaldutako beheko baraila-letagin izugarriak. Egitura berezi horiek gorputz osoko berreraikuntza batean integratu ziren, sorbaldan 3,3 metro inguruko altuera zuen animalia irudikatzeko. Oinarri zientifikoko 1:35 eskalako modeloak 23 × 11 cm neurtzen du.',
       specimenBasis: 'Pestszentlörinc',
       facts: [['Figuraren neurriak', '23 × 11 cm'], ['Generoa', 'Konobelodon'], ['Espeziea', 'K. atticus'], ['Sorbaldako altuera', '330 cm'], ['Aroa', 'Miozeno berantiarra–Pliozeno goiztiarra'], ['Jatorria', 'Europa eta, ziurrenik, Afrikako iparraldea']],
-      images: ['../../assets/products/official-hires/konobelodon.jpg', '../../assets/products/official-hires/konobelodon-2.jpg', '../../assets/products/official-hires/konobelodon-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/konobelodon.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/konobelodon-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/konobelodon',
     },
     'diplodocus-carnegii': {
@@ -377,7 +377,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Diplodocus carnegii</em> sauropodorik ezagunenetako bat da, gorputz luzanga eta 15,5 metro inguruko aparteko isatsa dituena. Eofaunaren berreraikuntza batez ere CM 84 holotipoan oinarritzen da, eta Asier Larramendik, Gregory S. Paulek eta Shu-yu Hsuk argitaratutako muskuluen eta eskeletoaren hiru dimentsioko berreraikuntzatik garatu zen <a href="https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24574" target="_blank" rel="noreferrer">parekoen ebaluazioa gainditutako ikerlan batean</a>. Prozesua hezurrez hezurreko eskeleto-modelotik muskulaturara, gorputz-bolumenera eta animaliak bizirik zuen kanpo-itxurara igaro zen. Zientifikoki zehatza den 1:40 eskalako modeloak 26 metro inguruko gorputz-luzera irudikatzen du eta 62 × 11 cm neurtzen du.',
       specimenBasis: 'Batez ere holotipoan oinarritua (CM 84)',
       facts: [['Figuraren neurriak', '62 × 11 cm'], ['Generoa', 'Diplodocus'], ['Espeziea', 'D. carnegii'], ['Luzera', '26 m'], ['Aroa', 'Jurasiko berantiarra'], ['Jatorria', 'Ipar Amerika']],
-      images: ['../../assets/products/official-hires/diplodocus.jpg', '../../assets/products/official-hires/diplodocus-2.jpg', '../../assets/products/official-hires/diplodocus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/diplodocus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/diplodocus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/diplodocus-carnegii',
     },
     'triceratops-sp': {
@@ -392,7 +392,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       specimenBasis: 'MOR 3027 eta UCMP 128561 (UCMP 128561 alera eskalatua)',
       facts: [['Figuraren neurriak', '13,5 × 20 cm'], ['Generoa', 'Triceratops'], ['Espeziea', 'T. sp.'], ['Aldakako altuera', '300 cm'], ['Aroa', 'Goi Kretazeoa'], ['Jatorria', 'Ipar Amerika']],
       factsHtml: { 'Espeziea': '<em>T.</em> <span class="taxon-qualifier">sp.</span>' },
-      images: ['../../assets/products/official-hires/triceratops.jpg', '../../assets/products/official-hires/triceratops-2.jpg', '../../assets/products/official-hires/triceratops-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/triceratops.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/triceratops-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/triceratops-sp',
       note: 'PVCzko figura hau bi kolore-aldaeratan dago eskuragarri eta bildumako edo jokorako txartel gehigarri bat dakar.',
     },
@@ -405,7 +405,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Deinotherium giganteum</em> bere familiako kiderik handienetako bat izan zen eta Europan bizi izan zen Erdi eta Goi Miozenoan. Berreraikuntza Kettlasbrunn eta Eppelsheimeko materialean oinarritzen da; ebidentzia horrek proportzio altuak eta anatomia gidatu zituen. Egungo elefanteek ez bezala, <em>Deinotherium</em> espezieak beheko barailan zituen bere letagin bereizgarriak, beherantz okertuta eta tronpa nahiko labur baten azpian; gainera, korrika egiteko gorputz-planarekin lotutako hainbat egokitzapen zituen. Oinarri zientifikoko 1:35 eskalako modeloak 3,7–4,1 metroko sorbaldako altuera zuen animalia irudikatzen du eta 13 × 20 cm neurtzen du.',
       specimenBasis: 'Kettlasbrunn eta Eppelsheim',
       facts: [['Figuraren neurriak', '13 × 20 cm'], ['Generoa', 'Deinotherium'], ['Espeziea', 'D. giganteum'], ['Sorbaldako altuera', '370–410 cm'], ['Aroa', 'Erdi Miozenoa–Miozeno berantiarra'], ['Jatorria', 'Europa']],
-      images: ['../../assets/products/official-hires/deinotherium.jpg', '../../assets/products/official-hires/deinotherium-2.jpg', '../../assets/products/official-hires/deinotherium-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/deinotherium.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/deinotherium-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/deinotherium',
     },
     atlasaurus: {
@@ -417,7 +417,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: '<em>Atlasaurus imelakei</em> Afrikako iparraldeko Erdi Jurasikoko neosauropodo primitiboa izan zen, Marokon aurkitutako ia eskeleto oso bakar batetik ezagutzen dena. Eofaunaren berreraikuntza tipo-ale horretan oinarritzen da, generoa bereizten duten ezohiko proportzioak gordetzen baititu. Lepoa nahiko laburra zen sauropodo batentzat, eta gorputz-adar luze eta proportzionatuek ahaide askok baino mugitzeko gaitasun handiagoa iradokitzen dute. Oinarri zientifikoko 1:40 eskalako modeloak 15,5 metro inguruko animalia irudikatzen du eta 22,5 × 30 cm neurtzen du.',
       specimenBasis: 'Tipo-alea',
       facts: [['Figuraren neurriak', '22,5 × 30 cm'], ['Generoa', 'Atlasaurus'], ['Espeziea', 'A. imelakei'], ['Luzera', '15,5 m'], ['Aroa', 'Erdi Jurasikoa'], ['Jatorria', 'Afrikako iparraldea']],
-      images: ['../../assets/products/official-hires/atlasaurus.jpg', '../../assets/products/official-hires/atlasaurus-2.jpg', '../../assets/products/official-hires/atlasaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/atlasaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/atlasaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/atlasaurus',
     },
     giganotosaurus: {
@@ -429,7 +429,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Ezagutzen den lehorreko harraparirik handienetako baten berreraikuntza honek MUCPv-CH1 holotipoa erabiltzen du oinarri anatomiko nagusi gisa eta beheko baraila osatugabe batetik ezagutzen den MUCPv-95 ale handiagora eskalatuta dago. Ikuspegi horrek ale osoenak dokumentatutako anatomia gordetzen du eta gorputz-tamaina handiagoaren ebidentzia ere islatzen du. Eskeletoa, muskulatura eta kanpo-bolumenak Eofaunaren ebidentziak gidatutako prozesuaren bidez berreraiki ziren. Amaitutako 1:35 eskalako modeloak 12–13 metroko animalia irudikatzen du eta 38 × 11 cm neurtzen du.',
       specimenBasis: 'MUCPv-CH1 (MUCPv-95 aleraino eskalatua)',
       facts: [['Figuraren neurriak', '38 × 11 cm'], ['Generoa', 'Giganotosaurus'], ['Espeziea', 'G. carolinii'], ['Luzera', '12–13 m'], ['Aroa', 'Goi Kretazeoaren hasiera'], ['Jatorria', 'Hego Amerika']],
-      images: ['../../assets/products/official-hires/giganotosaurus.jpg', '../../assets/products/official-hires/giganotosaurus-2.jpg', '../../assets/products/official-hires/giganotosaurus-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/giganotosaurus-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/giganotosaurus',
     },
     'straight-tusked-elephant': {
@@ -441,7 +441,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Letagin zuzeneko elefantea, <em>Palaeoloxodon antiquus</em>, ezagutzen den elefante-espezierik sendoenetako bat izan zen eta Europan bizi izan zen Erdi eta Goi Pleistozenoan. Eofaunaren berreraikuntza 152-E9, 175-E23A eta 175-E23B aleetan oinarritzen da. Haien anatomiak animaliaren gorputz trinkoa, oso letagin luze eta nahiko zuzenak eta kopetako gandor bereizgarriarekin lotutako muskulatura bereziki garatua definitu zituen. Espeziea egungo Afrikako baso-elefantearen ahaide hurbila da. Oinarri zientifikoko 1:35 eskalako modeloak 4 metro inguruko sorbaldako altuera irudikatzen du eta 12,5 × 24 cm neurtzen du.',
       specimenBasis: '152-E9 / 175-E23A / 175-E23B',
       facts: [['Figuraren neurriak', '12,5 × 24 cm'], ['Generoa', 'Palaeoloxodon'], ['Espeziea', 'P. antiquus'], ['Sorbaldako altuera', '400–420 cm'], ['Aroa', 'Erdi Pleistozenoa–Pleistozeno berantiarra'], ['Jatorria', 'Europa']],
-      images: ['../../assets/products/official-hires/straight-tusked-elephant.jpg', '../../assets/products/official-hires/straight-tusked-elephant-2.jpg', '../../assets/products/official-hires/straight-tusked-elephant-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/straight-tusked-elephant-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/straight-tusked-elephant',
     },
     'steppe-mammoth': {
@@ -453,7 +453,7 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{i
       pageDescriptionHtml: 'Estepako mamuta, <em>Mammuthus trogontherii</em>, mamut iletsua baino lehenagokoa izan zen eta gorputz-tamaina askoz handiagoa lortu zuen. Berreraikuntza MNHM PW1947/23 alean oinarritzen da, modeloaren proportzioak ezartzeko erabilitako ale bereziki handian. Animaliak 4–4,5 metroko sorbaldako altuera eta hotzera egokitutako ezaugarriak uztartzen zituen, hala nola ilaje trinkoa eta isats oso laburra. Ezaugarri horiek mamuten eboluzioaren etapa garrantzitsu gisa bereizten dute Pleistozenoko Eurasian. Oinarri zientifikoko 1:40 eskalako modeloak 15,5 × 19 cm neurtzen du.',
       specimenBasis: 'MNHM PW1947/23 (orain arte aurkitutako mamutik handiena)',
       facts: [['Figuraren neurriak', '15,5 × 19 cm'], ['Generoa', 'Mammuthus'], ['Espeziea', 'M. trogontherii'], ['Sorbaldako altuera', '400–450 cm'], ['Aroa', 'Erdi Pleistozenoa–Pleistozeno berantiarra'], ['Jatorria', 'Eurasia']],
-      images: ['../../assets/products/official-hires/steppe-mammoth.jpg', '../../assets/products/official-hires/steppe-mammoth-2.jpg', '../../assets/products/official-hires/steppe-mammoth-3.jpg'],
+      images: ['/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-2.jpg', '/eofauna-multilingual-review/assets/products/official-hires/steppe-mammoth-3.jpg'],
       officialUrl: 'https://www.eofauna.com/figures/steppe-mammoth',
     },
   };
